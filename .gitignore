@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+
+# Build and framework outputs
+/.svelte-kit
+/build
+.output
+.vercel
+.netlify
+.wrangler
+.cloudflare
+
+# Local environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Local runtime data
+/data
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Testing and coverage
+/coverage
+/playwright-report
+/test-results
+/blob-report
+
+# TypeScript / Vite artifacts
+*.tsbuildinfo
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# OS files
+.DS_Store
+Thumbs.db
